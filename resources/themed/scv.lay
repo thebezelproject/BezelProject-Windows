@@ -1,0 +1,468 @@
+<!-- default.lay file for The Bezel Project Super Cassette Vision pack -->
+
+<mamelayout version="2">
+
+  <element name="scv">
+    <image file="Super-Cassette-Vision.png" />
+  </element>
+
+  <view name="Super Cassette Vision System Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="scv">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="astrwrs">
+    <image file="Astro Wars - Invaders from Space (Japan, France) (En).png" />
+  </element>
+
+  <view name="astrwrs Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="astrwrs">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="astrwrs2">
+    <image file="Astro Wars II - Battle in Galaxy (Japan) (En).png" />
+  </element>
+
+  <view name="astrwrs2 Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="astrwrs2">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="basic">
+    <image file="Basic Nyuumon (Japan) (En).png" />
+  </element>
+
+  <view name="basic Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="basic">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="bdash">
+    <image file="Boulder Dash (Japan) (En).png" />
+  </element>
+
+  <view name="bdash Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="bdash">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="comicirc">
+    <image file="Comic Circus (Japan) (En).png" />
+  </element>
+
+  <view name="comicirc Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="comicirc">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="doraemon">
+    <image file="Doraemon (Japan) (En).png" />
+  </element>
+
+  <view name="doraemon Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="doraemon">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="dball">
+    <image file="Dragon Ball - Dragon Dai Hikyou (Japan) (En).png" />
+  </element>
+
+  <view name="dball Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="dball">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="dslayer">
+    <image file="Dragon Slayer (Japan) (En).png" />
+  </element>
+
+  <view name="dslayer Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="dslayer">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="elevfght">
+    <image file="Elevator Fight (Japan) (En).png" />
+  </element>
+
+  <view name="elevfght Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="elevfght">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="kungfurd">
+    <image file="Kung Fu Road (Japan) (En).png" />
+  </element>
+
+  <view name="kungfurd Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="kungfurd">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="lupin3">
+    <image file="Lupin Sansei (Japan) (En).png" />
+  </element>
+
+  <view name="lupin3 Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="lupin3">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="mappy">
+    <image file="Mappy (Japan) (En).png" />
+  </element>
+
+  <view name="mappy Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="mappy">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="milkyprn">
+    <image file="Milky Princess (Japan) (En).png" />
+  </element>
+
+  <view name="milkyprn Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="milkyprn">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="mine2049">
+    <image file="Miner 2049er (Japan) (En).png" />
+  </element>
+
+  <view name="mine2049 Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="mine2049">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="nebula">
+    <image file="Nebula (Japan) (En).png" />
+  </element>
+
+  <view name="nebula Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="nebula">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="nebulaa">
+    <image file="Nebula (Japan) (En) (Alt).png" />
+  </element>
+
+  <view name="nebulaa Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="nebulaa">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="polepos2">
+    <image file="Pole Position II (Japan) (En).png" />
+  </element>
+
+  <view name="polepos2 Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="polepos2">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="popchips">
+    <image file="Pop &amp; Chips (Japan) (En).png" />
+  </element>
+
+  <view name="popchips Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="popchips">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="prowrest">
+    <image file="Professional Wrestling (Japan) (En).png" />
+  </element>
+
+  <view name="prowrest Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="prowrest">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="punchboy">
+    <image file="Punch Boy (Japan) (En).png" />
+  </element>
+
+  <view name="punchboy Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="punchboy">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="rgmahjon">
+    <image file="Real Graphic Mahjongg (Japan).png" />
+  </element>
+
+  <view name="rgmahjon Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="rgmahjon">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="sansupyu">
+    <image file="Sansupyuta (Japan) (En).png" />
+  </element>
+
+  <view name="sansupyu Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="sansupyu">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="shogi">
+    <image file="Shougi Nyuumon (Japan).png" />
+  </element>
+
+  <view name="shogi Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="shogi">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="skykid">
+    <image file="Sky Kid (Japan) (En).png" />
+  </element>
+
+  <view name="skykid Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="skykid">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="starspdr">
+    <image file="Star Speeder (Japan) (En).png" />
+  </element>
+
+  <view name="starspdr Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="starspdr">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="baseball">
+    <image file="Super Baseball (Japan) (En).png" />
+  </element>
+
+  <view name="baseball Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="baseball">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="suprgolf">
+    <image file="Super Golf (Japan) (En).png" />
+  </element>
+
+  <view name="suprgolf Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="suprgolf">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="soccer">
+    <image file="Super Soccer (Japan) (En).png" />
+  </element>
+
+  <view name="soccer Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="soccer">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="soccera">
+    <image file="Super Soccer (Japan) (En).png" />
+  </element>
+
+  <view name="soccera Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="soccera">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="ttball">
+    <image file="Ton Ton Ball (Japan) (En).png" />
+  </element>
+
+  <view name="ttball Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="ttball">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="y2mnstld">
+    <image file="Wai Wai Monster Land (Japan) (En).png" />
+  </element>
+
+  <view name="y2mnstld Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="y2mnstld">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+  <element name="wheelrcr">
+    <image file="Wheelie Racer (Japan, France) (En).png" />
+  </element>
+
+  <view name="wheelrcr Artwork">
+    <screen index="0">
+      <bounds x="240" y="0" width="1440" height="1080" />
+    </screen>
+	
+    <element ref="wheelrcr">
+      <bounds x="0" y="0" width="1920" height="1080" />
+    </element>
+  </view>
+
+</mamelayout>
+
